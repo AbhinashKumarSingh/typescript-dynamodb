@@ -1,0 +1,19 @@
+{
+  "name": "wallet-assignment",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "ts-node src/tests/wallet.test.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.651.0",
+    "@aws-sdk/lib-dynamodb": "^3.651.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "@types/uuid": "^9.0.7"
+  }
+}
